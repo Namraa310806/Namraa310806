@@ -1,85 +1,130 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-label="Animated architecture of the Personal Cloud Assistant: React on Amplify, Cognito, API Gateway, Lambda, DynamoDB, S3 and CloudWatch, with no EC2" xmlns:c2pa="http://c2pa.org/manifest"><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0MzU4OWYzYS1kOTZmLTQ1YjUtYTRhNS1lM2I2ZGU5N2VlNGEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOvLjGPPCWtYundf6M3Wnr4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplZTgxNmMyNy1kODQ4LTQxNDItOWE5OC1hOTM0NzBhZTVkMDVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoyuybP1LFOWg01em5MpL6KAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggp8qg0dwmfB2qQttWMoJiFPT6U+IFFBCy40lh65rPD2ukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLdVPW5kFnrxsjJGVBLaM8EAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIC4/TnE7vqYeNTvKo3YzIk+bk6daLgU7BXuNXXGGyhJCZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQFAZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQzNTg5ZjNhLWQ5NmYtNDViNS1hNGE1LWUzYjZkZTk3ZWU0YS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQxYjA2Y2I4LWU1NTYtNDMwYS04NGU2LTQzYTQ5ZTI0OGZkMXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCnyqDR3CZ8HapC21YygmIU9PpT4gUUELLjSWHrms8Pa6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg0D/Wz3GjUhYm80hs1qT3bBAmBQHxNDW44ajnZd6eoHuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggtjF3sbuXsIn/GPixPg6cCQXb/P+Z8ueryhu1fvCKCCR0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJTeRzxHTHK2TS+EeINBII8N6h8ZwJOrITlmdniv9PB7rs9V9Q0ceIRv28y+IGJ/AAeXsqI0Tq9KwRGPxXdX+So=</c2pa:manifest></metadata>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="452" viewBox="0 0 1000 452" role="img" aria-label="Animated scene of the Personal Cloud Assistant: a React 19 app on Amplify gets a JWT from Cognito, requests pass through API Gateway to Lambda functions with least-privilege IAM that read and write DynamoDB notes and S3 files, downloads use presigned URLs straight from S3, CloudWatch custom metrics feed an admin-only dashboard, and there is no EC2 and zero fixed server cost." xmlns:c2pa="http://c2pa.org/manifest">
   <defs>
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="3" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1b2330"/></pattern>
+    <linearGradient id="barg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <linearGradient id="barw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#f87171"/></linearGradient>
+    <linearGradient id="barok" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    
   </defs>
-  <rect width="1000" height="360" rx="18" fill="#0d1117"/>
-  <rect x="1" y="1" width="998" height="358" rx="17" fill="none" stroke="#30363d"/>
-
+  <rect width="1000" height="452" rx="18" fill="#0d1117"/>
+  <rect width="1000" height="452" rx="18" fill="url(#dots)"/>
+  <rect x="1" y="1" width="998" height="450" rx="17" fill="none" stroke="#30363d"/>
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-    <text x="40" y="38" font-size="15" fill="#8b949e">// Personal Cloud Assistant · fully serverless, zero EC2 to maintain</text>
-
-    <!-- links -->
-    <g stroke="#30363d" stroke-width="2" stroke-dasharray="6 6" fill="none">
-      <line x1="180" y1="185" x2="240" y2="185"/>
-      <line x1="390" y1="185" x2="450" y2="185"/>
-      <line x1="600" y1="185" x2="700" y2="115"/>
-      <line x1="600" y1="185" x2="700" y2="255"/>
-      <line x1="525" y1="220" x2="525" y2="280"/>
-    </g>
-    <!-- auth links -->
-    <g stroke="#f472b6" stroke-width="2" stroke-dasharray="4 5" fill="none" stroke-opacity="0.8">
-      <path d="M 105 150 L 240 90"><animate attributeName="stroke-dashoffset" from="0" to="-18" dur="0.9s" repeatCount="indefinite"/></path>
-      <path d="M 315 116 L 315 150"><animate attributeName="stroke-dashoffset" from="0" to="-18" dur="0.9s" repeatCount="indefinite"/></path>
-    </g>
-    <text x="118" y="112" font-size="12" fill="#f472b6">JWT</text>
-
-    <!-- nodes -->
-    <g font-size="15" font-weight="700" text-anchor="middle">
-      <rect x="30" y="150" width="150" height="70" rx="12" fill="#161b22" stroke="#61DAFB"/>
-      <text x="105" y="182" fill="#e5e7eb">React 19</text>
-      <text x="105" y="203" font-size="12" font-weight="400" fill="#8b949e">Amplify CI/CD</text>
-
-      <rect x="240" y="54" width="150" height="62" rx="12" fill="#161b22" stroke="#f472b6"/>
-      <text x="315" y="82" fill="#e5e7eb">Cognito</text>
-      <text x="315" y="102" font-size="12" font-weight="400" fill="#8b949e">JWT auth</text>
-
-      <rect x="240" y="150" width="150" height="70" rx="12" fill="#161b22" stroke="#FF9900"/>
-      <text x="315" y="182" fill="#e5e7eb">API Gateway</text>
-      <text x="315" y="203" font-size="12" font-weight="400" fill="#8b949e">stateless REST</text>
-
-      <rect x="450" y="150" width="150" height="70" rx="12" fill="#161b22" stroke="#FF9900"/>
-      <text x="525" y="182" fill="#e5e7eb">Lambda</text>
-      <text x="525" y="203" font-size="12" font-weight="400" fill="#8b949e">least-privilege IAM</text>
-
-      <rect x="700" y="80" width="170" height="70" rx="12" fill="#161b22" stroke="#4053D6"/>
-      <text x="785" y="112" fill="#e5e7eb">DynamoDB</text>
-      <text x="785" y="133" font-size="12" font-weight="400" fill="#8b949e">notes</text>
-
-      <rect x="700" y="220" width="170" height="70" rx="12" fill="#161b22" stroke="#3F8624"/>
-      <text x="785" y="252" fill="#e5e7eb">S3</text>
-      <text x="785" y="273" font-size="12" font-weight="400" fill="#8b949e">files via presigned URLs</text>
-
-      <rect x="450" y="280" width="150" height="56" rx="12" fill="#161b22" stroke="#E7157B"/>
-      <text x="525" y="304" fill="#e5e7eb">CloudWatch</text>
-      <text x="525" y="324" font-size="12" font-weight="400" fill="#8b949e">custom metrics</text>
-    </g>
-    <text x="620" y="312" font-size="12" fill="#8b949e">→ admin-only monitoring dashboard</text>
-
-    <!-- request packets -->
-    <g>
-      <g>
-        <animateMotion dur="6s" begin="0s" repeatCount="indefinite" path="M 105 185 L 525 185 L 785 115"/>
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.92;1" dur="6s" repeatCount="indefinite"/>
-        <circle r="7" fill="#a78bfa" filter="url(#glow)"/>
-      </g>
-      <g>
-        <animateMotion dur="6s" begin="-3s" repeatCount="indefinite" path="M 105 185 L 525 185 L 785 255"/>
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.92;1" dur="6s" begin="-3s" repeatCount="indefinite"/>
-        <circle r="7" fill="#34d399" filter="url(#glow)"/>
-      </g>
-      <g>
-        <animateMotion dur="3s" begin="-1s" repeatCount="indefinite" path="M 525 185 L 525 308"/>
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3s" begin="-1s" repeatCount="indefinite"/>
-        <circle r="5" fill="#E7157B" filter="url(#glow)"/>
-      </g>
-    </g>
-
-    <rect x="880" y="150" width="96" height="70" rx="12" fill="#0d1117" stroke="#34d399" stroke-opacity="0.7"/>
-    <text x="928" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#34d399">no EC2</text>
-    <text x="928" y="195" text-anchor="middle" font-size="11" fill="#6ee7b7">zero fixed</text>
-    <text x="928" y="209" text-anchor="middle" font-size="11" fill="#6ee7b7">server cost</text>
+<text x="40" y="38" font-size="15" fill="#a8b0bd">// Personal Cloud Assistant · fully serverless</text>
+<text x="970" y="38" font-size="12" text-anchor="end" fill="#fbbf24">no EC2 · zero fixed server cost</text>
+<line x1="170" y1="134" x2="210" y2="134" stroke="#3d4655" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="330" y1="134" x2="370" y2="134" stroke="#3d4655" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="500" y1="134" x2="540" y2="134" stroke="#3d4655" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M 700 134 H 720 V 99 H 740" fill="none" stroke="#3d4655" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M 700 134 H 720 V 167 H 740" fill="none" stroke="#3d4655" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="30" y="72" width="140" height="124" rx="14" fill="#161b22" stroke="#5B8DEF" stroke-width="1.5"/>
+<text x="100" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#e5e7eb">React 19</text>
+<rect x="44" y="102" width="112" height="64" rx="7" fill="#0b0f14" stroke="#3d4655"/>
+<line x1="44" y1="115" x2="156" y2="115" stroke="#3d4655"/>
+<circle cx="53" cy="108.5" r="2.3" fill="#f87171"/>
+<circle cx="62" cy="108.5" r="2.3" fill="#fbbf24"/>
+<circle cx="71" cy="108.5" r="2.3" fill="#34d399"/>
+<rect x="54" y="123" width="70" height="6" rx="3" fill="#5B8DEF" opacity="0.35"><animate attributeName="opacity" values="0.35;1;0.35" keyTimes="0;0.5;1" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></rect>
+<rect x="54" y="135" width="54" height="6" rx="3" fill="#5B8DEF" opacity="0.35"><animate attributeName="opacity" values="0.35;1;0.35" keyTimes="0;0.5;1" dur="2.4s" begin="0.5s" repeatCount="indefinite"/></rect>
+<rect x="54" y="147" width="62" height="6" rx="3" fill="#5B8DEF" opacity="0.35"><animate attributeName="opacity" values="0.35;1;0.35" keyTimes="0;0.5;1" dur="2.4s" begin="1.0s" repeatCount="indefinite"/></rect>
+<text x="100" y="186" text-anchor="middle" font-size="10" fill="#8b949e">Amplify CI/CD</text>
+<rect x="210" y="72" width="120" height="124" rx="14" fill="#161b22" stroke="#fbbf24" stroke-width="1.5"/>
+<text x="270" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#e5e7eb">Cognito</text>
+<path d="M 270 106 l 20 7 v 14 c 0 15 -10 24 -20 28 c -10 -4 -20 -13 -20 -28 v -14 z" fill="#2a2208" stroke="#fbbf24" stroke-width="1.5"/>
+<polyline points="261,129 268,136 281,121" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"><animate attributeName="opacity" values="0.3;1;1;0.3" keyTimes="0;0.15;0.8;1" dur="7s" repeatCount="indefinite"/></polyline>
+<text x="270" y="186" text-anchor="middle" font-size="10" fill="#8b949e">JWT auth</text>
+<path d="M 270 72 C 270 40, 100 40, 100 72" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4 5" stroke-opacity="0.8"><animate attributeName="stroke-dashoffset" values="18;0" keyTimes="0;1" dur="0.8s" repeatCount="indefinite"/></path>
+<text x="185" y="62" text-anchor="middle" font-size="10" font-weight="700" fill="#fcd34d">issues a JWT</text>
+<rect x="370" y="72" width="130" height="124" rx="14" fill="#161b22" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="435" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#e5e7eb">API Gateway</text>
+<rect x="395" y="104" width="80" height="18" rx="9" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.7"><animate attributeName="fill-opacity" values="0.12;0.6;0.12;0.12" keyTimes="0;0.08;0.2;1" dur="3.6s" begin="0.0s" repeatCount="indefinite"/></rect>
+<text x="435" y="117" text-anchor="middle" font-size="10" font-weight="700" fill="#e5e7eb">GET</text>
+<rect x="395" y="128" width="80" height="18" rx="9" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.7"><animate attributeName="fill-opacity" values="0.12;0.6;0.12;0.12" keyTimes="0;0.08;0.2;1" dur="3.6s" begin="1.2s" repeatCount="indefinite"/></rect>
+<text x="435" y="141" text-anchor="middle" font-size="10" font-weight="700" fill="#e5e7eb">POST</text>
+<rect x="395" y="152" width="80" height="18" rx="9" fill="#f87171" fill-opacity="0.12" stroke="#f87171" stroke-opacity="0.7"><animate attributeName="fill-opacity" values="0.12;0.6;0.12;0.12" keyTimes="0;0.08;0.2;1" dur="3.6s" begin="2.4s" repeatCount="indefinite"/></rect>
+<text x="435" y="165" text-anchor="middle" font-size="10" font-weight="700" fill="#e5e7eb">DELETE</text>
+<text x="435" y="188" text-anchor="middle" font-size="10" fill="#8b949e">stateless REST</text>
+<rect x="540" y="72" width="160" height="124" rx="14" fill="#161b22" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="620" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#e5e7eb">Lambda</text>
+<circle cx="572" cy="136" r="13" fill="#2a1d05" stroke="#f59e0b" stroke-opacity="0.45"/>
+<text x="572" y="141" text-anchor="middle" font-size="14" font-weight="700" fill="#fbbf24">λ</text>
+<circle cx="572" cy="136" r="13" fill="#f59e0b" fill-opacity="0"><animate attributeName="fill-opacity" values="0;0.55;0;0" keyTimes="0;0.08;0.3;1" dur="3.2s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="572" cy="136" r="13" fill="none" stroke="#fbbf24" stroke-width="2" opacity="0"><animate attributeName="r" values="13;24;24" keyTimes="0;0.35;1" dur="3.2s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.35;1" dur="3.2s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="604" cy="136" r="13" fill="#2a1d05" stroke="#f59e0b" stroke-opacity="0.45"/>
+<text x="604" y="141" text-anchor="middle" font-size="14" font-weight="700" fill="#fbbf24">λ</text>
+<circle cx="604" cy="136" r="13" fill="#f59e0b" fill-opacity="0"><animate attributeName="fill-opacity" values="0;0.55;0;0" keyTimes="0;0.08;0.3;1" dur="3.2s" begin="0.8s" repeatCount="indefinite"/></circle>
+<circle cx="604" cy="136" r="13" fill="none" stroke="#fbbf24" stroke-width="2" opacity="0"><animate attributeName="r" values="13;24;24" keyTimes="0;0.35;1" dur="3.2s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.35;1" dur="3.2s" begin="0.8s" repeatCount="indefinite"/></circle>
+<circle cx="636" cy="136" r="13" fill="#2a1d05" stroke="#f59e0b" stroke-opacity="0.45"/>
+<text x="636" y="141" text-anchor="middle" font-size="14" font-weight="700" fill="#fbbf24">λ</text>
+<circle cx="636" cy="136" r="13" fill="#f59e0b" fill-opacity="0"><animate attributeName="fill-opacity" values="0;0.55;0;0" keyTimes="0;0.08;0.3;1" dur="3.2s" begin="1.6s" repeatCount="indefinite"/></circle>
+<circle cx="636" cy="136" r="13" fill="none" stroke="#fbbf24" stroke-width="2" opacity="0"><animate attributeName="r" values="13;24;24" keyTimes="0;0.35;1" dur="3.2s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.35;1" dur="3.2s" begin="1.6s" repeatCount="indefinite"/></circle>
+<circle cx="668" cy="136" r="13" fill="#2a1d05" stroke="#f59e0b" stroke-opacity="0.45"/>
+<text x="668" y="141" text-anchor="middle" font-size="14" font-weight="700" fill="#fbbf24">λ</text>
+<circle cx="668" cy="136" r="13" fill="#f59e0b" fill-opacity="0"><animate attributeName="fill-opacity" values="0;0.55;0;0" keyTimes="0;0.08;0.3;1" dur="3.2s" begin="2.4000000000000004s" repeatCount="indefinite"/></circle>
+<circle cx="668" cy="136" r="13" fill="none" stroke="#fbbf24" stroke-width="2" opacity="0"><animate attributeName="r" values="13;24;24" keyTimes="0;0.35;1" dur="3.2s" begin="2.4000000000000004s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.35;1" dur="3.2s" begin="2.4000000000000004s" repeatCount="indefinite"/></circle>
+<text x="620" y="170" text-anchor="middle" font-size="10" fill="#8b949e">runs per request, idle otherwise</text>
+<text x="620" y="186" text-anchor="middle" font-size="10" fill="#fcd34d">least-privilege IAM roles</text>
+<rect x="740" y="70" width="230" height="56" rx="14" fill="#161b22" stroke="#5B8DEF" stroke-width="1.5"/>
+<ellipse cx="772" cy="110" rx="14" ry="4" fill="#12203d" stroke="#5B8DEF"/><rect x="758" y="86" width="28" height="24" fill="#12203d"/><line x1="758" y1="86" x2="758" y2="110" stroke="#5B8DEF"/><line x1="786" y1="86" x2="786" y2="110" stroke="#5B8DEF"/><ellipse cx="772" cy="86" rx="14" ry="4" fill="#1c3260" stroke="#5B8DEF"/>
+<text x="802" y="95" font-size="13" font-weight="700" fill="#e5e7eb">DynamoDB</text><text x="802" y="112" font-size="10" fill="#8b949e">notes</text>
+<rect x="906" y="82" width="44" height="6" rx="3" fill="#5B8DEF" fill-opacity="0.25"><animate attributeName="fill-opacity" values="0.25;1;0.25;0.25" keyTimes="0;0.1;0.3;1" dur="3.4s" begin="0.0s" repeatCount="indefinite"/></rect>
+<rect x="920" y="93" width="30" height="6" rx="3" fill="#5B8DEF" fill-opacity="0.25"><animate attributeName="fill-opacity" values="0.25;1;0.25;0.25" keyTimes="0;0.1;0.3;1" dur="3.4s" begin="0.55s" repeatCount="indefinite"/></rect>
+<rect x="912" y="104" width="38" height="6" rx="3" fill="#5B8DEF" fill-opacity="0.25"><animate attributeName="fill-opacity" values="0.25;1;0.25;0.25" keyTimes="0;0.1;0.3;1" dur="3.4s" begin="1.1s" repeatCount="indefinite"/></rect>
+<rect x="740" y="138" width="230" height="56" rx="14" fill="#161b22" stroke="#34d399" stroke-width="1.5"/>
+<path d="M 758 158 h 28 l -4 24 h -20 z" fill="#0f2a1d" stroke="#34d399"/><ellipse cx="772" cy="158" rx="14" ry="3.5" fill="#14402b" stroke="#34d399"/>
+<text x="802" y="163" font-size="13" font-weight="700" fill="#e5e7eb">S3</text><text x="802" y="180" font-size="10" fill="#8b949e">files · presigned URLs</text>
+<rect x="924" y="152" width="9" height="12" rx="2" fill="#34d399" opacity="0.2"><animate attributeName="opacity" values="0.2;1;1;0.2;0.2" keyTimes="0;0.1;0.5;0.62;1" dur="3.8s" begin="0.0s" repeatCount="indefinite"/></rect>
+<rect x="937" y="152" width="9" height="12" rx="2" fill="#34d399" opacity="0.2"><animate attributeName="opacity" values="0.2;1;1;0.2;0.2" keyTimes="0;0.1;0.5;0.62;1" dur="3.8s" begin="0.9s" repeatCount="indefinite"/></rect>
+<rect x="950" y="152" width="9" height="12" rx="2" fill="#34d399" opacity="0.2"><animate attributeName="opacity" values="0.2;1;1;0.2;0.2" keyTimes="0;0.1;0.5;0.62;1" dur="3.8s" begin="1.8s" repeatCount="indefinite"/></rect>
+<path d="M 855 194 V 224 H 100 V 196" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="4 5" stroke-opacity="0.7"><animate attributeName="stroke-dashoffset" values="0;18" keyTimes="0;1" dur="0.9s" repeatCount="indefinite"/></path>
+<text x="480" y="217" text-anchor="middle" font-size="10" font-weight="700" fill="#6ee7b7">presigned URL · browser downloads straight from S3</text>
+<g opacity="0"><animateMotion dur="7.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.0000;0.1571;1" path="M 270 72 C 270 40, 100 40, 100 72"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0000;0.0120;0.1451;0.1571;1" dur="7.0s" repeatCount="indefinite"/><circle r="6" fill="#fbbf24" filter="url(#glow)"/></g>
+<g opacity="0"><animateMotion dur="7.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.1857;0.5143;1" path="M 100 134 H 640"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1857;0.1977;0.5023;0.5143;1" dur="7.0s" repeatCount="indefinite"/><circle r="6" fill="#22d3ee" filter="url(#glow)"/></g>
+<g opacity="0"><animateMotion dur="7.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.5429;0.6571;1" path="M 700 134 H 720 V 99 H 790"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5429;0.5549;0.6451;0.6571;1" dur="7.0s" repeatCount="indefinite"/><circle r="6" fill="#5B8DEF" filter="url(#glow)"/></g>
+<g opacity="0"><animateMotion dur="7.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.5571;0.6714;1" path="M 700 134 H 720 V 167 H 790"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5571;0.5691;0.6594;0.6714;1" dur="7.0s" repeatCount="indefinite"/><circle r="6" fill="#34d399" filter="url(#glow)"/></g>
+<g opacity="0"><animateMotion dur="7.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.7000;0.9571;1" path="M 855 194 V 224 H 100 V 196"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.7000;0.7120;0.9451;0.9571;1" dur="7.0s" repeatCount="indefinite"/><circle r="6" fill="#34d399" filter="url(#glow)"/></g>
+<rect x="30" y="240" width="450" height="176" rx="14" fill="#0b0f14" stroke="#30363d"/>
+<text x="46" y="264" font-size="12" fill="#a8b0bd">// what you do not run</text>
+<rect x="56" y="280" width="120" height="26" rx="6" fill="#161b22" stroke="#3d4655"/>
+<circle cx="68" cy="293" r="3" fill="#6b7280" opacity="0.5"><animate attributeName="opacity" values="0.2;0.8;0.2" keyTimes="0;0.5;1" dur="1.4s" repeatCount="indefinite"/></circle>
+<line x1="82" y1="293" x2="164" y2="293" stroke="#2a3340" stroke-width="3" stroke-linecap="round"/>
+<rect x="56" y="314" width="120" height="26" rx="6" fill="#161b22" stroke="#3d4655"/>
+<circle cx="68" cy="327" r="3" fill="#6b7280" opacity="0.5"><animate attributeName="opacity" values="0.2;0.8;0.2" keyTimes="0;0.5;1" dur="1.7s" repeatCount="indefinite"/></circle>
+<line x1="82" y1="327" x2="164" y2="327" stroke="#2a3340" stroke-width="3" stroke-linecap="round"/>
+<rect x="56" y="348" width="120" height="26" rx="6" fill="#161b22" stroke="#3d4655"/>
+<circle cx="68" cy="361" r="3" fill="#6b7280" opacity="0.5"><animate attributeName="opacity" values="0.2;0.8;0.2" keyTimes="0;0.5;1" dur="2.0s" repeatCount="indefinite"/></circle>
+<line x1="82" y1="361" x2="164" y2="361" stroke="#2a3340" stroke-width="3" stroke-linecap="round"/>
+<text x="116" y="270" font-size="0"> </text>
+<line x1="44" y1="394" x2="188" y2="276" stroke="#f87171" stroke-width="5" stroke-linecap="round" stroke-dasharray="190" stroke-dashoffset="190"><animate attributeName="stroke-dashoffset" values="190;0;0;190" keyTimes="0;0.2;0.9;1" dur="6s" repeatCount="indefinite"/></line>
+<text x="116" y="408" text-anchor="middle" font-size="12" font-weight="700" fill="#fca5a5">EC2</text>
+<rect x="216" y="280" width="246" height="24" rx="12" fill="#0d1117" stroke="#fbbf24" stroke-opacity="0.7"/>
+<text x="339" y="296" text-anchor="middle" font-size="11" font-weight="700" fill="#fbbf24">zero fixed server cost</text>
+<rect x="216" y="312" width="246" height="24" rx="12" fill="#0d1117" stroke="#34d399" stroke-opacity="0.7"/>
+<text x="339" y="328" text-anchor="middle" font-size="11" font-weight="700" fill="#34d399">Cognito JWT on every request</text>
+<rect x="216" y="344" width="246" height="24" rx="12" fill="#0d1117" stroke="#22d3ee" stroke-opacity="0.7"/>
+<text x="339" y="360" text-anchor="middle" font-size="11" font-weight="700" fill="#22d3ee">least-privilege IAM roles</text>
+<rect x="216" y="376" width="246" height="24" rx="12" fill="#0d1117" stroke="#5B8DEF" stroke-opacity="0.7"/>
+<text x="339" y="392" text-anchor="middle" font-size="11" font-weight="700" fill="#5B8DEF">stateless REST via API Gateway</text>
+<rect x="500" y="240" width="470" height="176" rx="14" fill="#0b0f14" stroke="#30363d"/>
+<text x="516" y="264" font-size="12" fill="#a8b0bd">CloudWatch · custom metrics</text>
+<circle cx="930" cy="260" r="4" fill="#f87171" filter="url(#glow)"><animate attributeName="opacity" values="1;0.25;1" keyTimes="0;0.5;1" dur="1.2s" repeatCount="indefinite"/></circle><text x="922" y="264" text-anchor="end" font-size="10" fill="#f87171">LIVE</text>
+<rect x="516" y="276" width="140" height="94" rx="10" fill="#0d1117" stroke="#2a3340"/>
+<text x="526" y="294" font-size="10" fill="#8b949e">operations</text>
+<g transform="translate(516,276)"><line x1="8" y1="82" x2="132" y2="82" stroke="#1f2733"/><path d="M 8 74 L 30 68 L 52 70 L 74 56 L 96 58 L 118 42 L 132 36" pathLength="1" fill="none" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;0;0;1" keyTimes="0;0.45;0.9;1" dur="5s" begin="0.0s" repeatCount="indefinite"/></path></g>
+<g transform="translate(516,276)"><g opacity="0"><animateMotion dur="5s" begin="0.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1;0" keyTimes="0;0.45;0.9;1" path="M 8 74 L 30 68 L 52 70 L 74 56 L 96 58 L 118 42 L 132 36"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.9;0.93;1" dur="5s" begin="0.0s" repeatCount="indefinite"/><circle r="4" fill="#22d3ee" filter="url(#glow)"/></g></g>
+<rect x="666" y="276" width="140" height="94" rx="10" fill="#0d1117" stroke="#2a3340"/>
+<text x="676" y="294" font-size="10" fill="#8b949e">request duration</text>
+<g transform="translate(666,276)"><line x1="8" y1="82" x2="132" y2="82" stroke="#1f2733"/><path d="M 8 58 C 30 40, 40 76, 62 58 S 100 40, 132 58" pathLength="1" fill="none" stroke="#f472b6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;0;0;1" keyTimes="0;0.45;0.9;1" dur="5s" begin="0.4s" repeatCount="indefinite"/></path></g>
+<g transform="translate(666,276)"><g opacity="0"><animateMotion dur="5s" begin="0.4s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1;0" keyTimes="0;0.45;0.9;1" path="M 8 58 C 30 40, 40 76, 62 58 S 100 40, 132 58"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.9;0.93;1" dur="5s" begin="0.4s" repeatCount="indefinite"/><circle r="4" fill="#f472b6" filter="url(#glow)"/></g></g>
+<rect x="816" y="276" width="140" height="94" rx="10" fill="#0d1117" stroke="#2a3340"/>
+<text x="826" y="294" font-size="10" fill="#8b949e">errors</text>
+<g transform="translate(816,276)"><line x1="8" y1="82" x2="132" y2="82" stroke="#1f2733"/><path d="M 8 78 L 50 78 L 60 66 L 70 78 L 132 78" pathLength="1" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;0;0;1" keyTimes="0;0.45;0.9;1" dur="5s" begin="0.8s" repeatCount="indefinite"/></path></g>
+<g transform="translate(816,276)"><g opacity="0"><animateMotion dur="5s" begin="0.8s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1;0" keyTimes="0;0.45;0.9;1" path="M 8 78 L 50 78 L 60 66 L 70 78 L 132 78"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.9;0.93;1" dur="5s" begin="0.8s" repeatCount="indefinite"/><circle r="4" fill="#fbbf24" filter="url(#glow)"/></g></g>
+<text x="516" y="396" font-size="11" font-weight="700" fill="#6ee7b7">→ admin-only monitoring dashboard</text>
+<text x="40" y="438" font-size="11" fill="#6b7280">AWS Lambda · API Gateway · DynamoDB · S3 · Cognito · CloudWatch · React 19 · Amplify</text>
   </g>
-</svg>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphZDM3OGVhNy05M2FlLTQ2YjAtYmFjMS0yMDg2MGQ5YjUzOGMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaE5xAvXzbK5N4Uu02YWHyVkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphN2MyY2RmZC1lZmZjLTQyZjEtODUzZS1lYjU2MDFjZGY5ZWZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoxnhZod9rkEJfszv7kkyx6wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggREp/+WkxX8S4Z+p9fCqI+pclp0OaEsPcRpjDm7JKm9CkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaC8Uw4i/cWHBQ1/My1WMuv4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHF9wyNYiApLpfBmA/znluW4WPzji6P2MAAjg8q6VELjZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVBbZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmFkMzc4ZWE3LTkzYWUtNDZiMC1iYWMxLTIwODYwZDliNTM4Yy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjc3OGZkZjVhLWVmN2ItNDAzNy05MDA1LTQ2NjMyZjg3MTMxZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBESn/5aTFfxLhn6n18Koj6lyWnQ5oSw9xGmMObskqb0KJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgggnlMcNQRX5pBFAgcOGGPt0PBr4y+/E5uHkbAyXCG1sGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggGrRAuEi+51s8Nv47Fk//ULFUnh5waZ9aJZtqSPmfhO10Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEEeNo3TmAptFthGYIuTiucqI7e2cEww5wUVz9ArAIQGXza5RSYwIlhu1hNaC0bKHEM5pLWCqe4GiBPYZjBORx4=</c2pa:manifest></metadata></svg>
