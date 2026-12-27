@@ -8,6 +8,7 @@
 [![Django](https://img.shields.io/badge/Django-Contributor-092E20?style=for-the-badge&logo=django&logoColor=white)](https://github.com/django/django/pulls?q=is%3Apr+author%3ANamraa310806+is%3Amerged)
 [![Microsoft Agent Framework](https://img.shields.io/badge/Microsoft_Agent_Framework-Contributor-0078D4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/microsoft/agent-framework/pulls?q=is%3Apr+author%3ANamraa310806+is%3Amerged)
 [![Open Food Facts](https://img.shields.io/badge/Open_Food_Facts-Contributor-FF8714?style=for-the-badge&logoColor=white)](https://github.com/openfoodfacts/openfoodfacts-explorer/pulls?q=is%3Apr+author%3ANamraa310806+is%3Amerged)
+[![OCaml](https://img.shields.io/badge/OCaml-Contributor-EC6813?style=for-the-badge&logo=ocaml&logoColor=white)](https://github.com/ocaml/ocaml/pulls?q=is%3Apr+author%3ANamraa310806+is%3Amerged)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Namraa310806-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Namraa310806)
 [![Portfolio](https://img.shields.io/badge/Portfolio-A78BFA?style=for-the-badge&logo=firefox&logoColor=white)](https://namraa310806.github.io/Portfolio/)
@@ -16,7 +17,7 @@
 [![LeetCode](https://img.shields.io/badge/LeetCode-2207-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/patelnamraa08/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patelnamraa88@gmail.com)
 
-<img src="./assets/orgs.svg" alt="Upstream contributions to Celery, Django, Microsoft Agent Framework and Open Food Facts" width="100%" />
+<img src="./assets/orgs.svg" alt="Upstream contributions to Celery, Django, Microsoft Agent Framework, Open Food Facts and OCaml" width="100%" />
 
 <a href="#snapshot"><b>Snapshot</b></a> · <a href="#upstream"><b>Upstream work</b></a> · <a href="#systems"><b>Systems</b></a> · <a href="#projects"><b>Projects</b></a> · <a href="#experience"><b>Experience</b></a> · <a href="#contact"><b>Contact</b></a>
 
@@ -31,7 +32,7 @@
 
 - **Target roles:** Summer 2027 SDE / Backend / ML internships
 - **Education:** B.Tech, Computer Science & Business Systems at PDEU — **9.61/10**, expected May 2028; Diploma in Computer Science — **9.78/10**
-- **Upstream engineering:** Contributions to Celery, Django, Microsoft Agent Framework and Open Food Facts, including fixes for concurrency, ORM state, workflow isolation and memory handling
+- **Upstream engineering:** Contributions to Celery, Django, Microsoft Agent Framework, Open Food Facts and OCaml, including fixes for concurrency, ORM state, workflow isolation and memory handling
 - **Systems:** C++20 limit order book and matching engine — **278× throughput improvement** on a cancel-heavy workload; tested with ASan, UBSan and TSan
 - **Industry experience:** Django backend internship; database indexing and ORM tuning reduced average API response time by **25%** under production load
 - **Achievements:** JPMorgan Chase Code for Good 2026 winner; Google The Big Code 2026 Round 2; Amazon ML Challenge 2025 top 2,500 of 30,000+
@@ -64,7 +65,7 @@ namraa@upstream
 focus      backend reliability · systems correctness
 interests  concurrency · memory · shared state · distributed systems
 approach   reproduce → isolate root cause → minimal fix → regression tests
-upstream   Celery · Django · Microsoft Agent Framework · Open Food Facts
+upstream   Celery · Django · Microsoft Agent Framework · Open Food Facts · OCaml
 builds     C++ matching engine · async backend systems · cloud applications
 status     open to Summer 2027 SDE / Backend / ML internships
 ```
@@ -79,7 +80,7 @@ status     open to Summer 2027 SDE / Backend / ML internships
 |:---:|:---:|:---:|
 | matching throughput gain | API latency reduction | B.Tech CGPA |
 
-<img src="./assets/upstream.svg" alt="Selected upstream contributions to Celery, Django, Microsoft Agent Framework and Open Food Facts" width="100%" />
+<img src="./assets/upstream.svg" alt="Selected upstream contributions to Celery, Django, Microsoft Agent Framework, Open Food Facts and OCaml" width="100%" />
 
 </div>
 
@@ -101,6 +102,8 @@ I contribute fixes and features to production repositories, with particular inte
 | Redis result consumer deadlocked | Celery | Guarded a redundant `UNSUBSCRIBE` path that re-entered a non-reentrant lock | [#10497](https://github.com/celery/celery/pull/10497)<br/><sub>shipped in 5.7.0</sub> |
 | Synthetic compaction summaries disappeared | Microsoft Agent Framework | Reworked `before_run` reconciliation so summaries survive subsequent agent runs | [#7944](https://github.com/microsoft/agent-framework/pull/7944)<br/><sub>shipped in 1.19.0</sub> |
 | Certificate expiry during verification | Celery | Added an explicit expiry check before certificate verification | [#10510](https://github.com/celery/celery/pull/10510) |
+| Unbuffered `output_bigarray` never flushed the channel | OCaml | Added the missing flush for unbuffered mode and a regression test covering full and partial Bigarray writes | [#15469](https://github.com/ocaml/ocaml/pull/15469) |
+| `Float.Array.shuffle` skipped `rand` range validation | OCaml | Added the same range check `Array.shuffle` uses, so an out-of-range index can't silently produce a non-uniform shuffle; added a `Changes` entry | [#15484](https://github.com/ocaml/ocaml/pull/15484) |
 
 <div align="center">
 
